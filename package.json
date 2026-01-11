@@ -1,0 +1,27 @@
+{
+  "name": "cyber-pcb-ui",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "./dist/cyber-pcb-ui.umd.js",
+  "module": "./dist/cyber-pcb-ui.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/cyber-pcb-ui.es.js",
+      "require": "./dist/cyber-pcb-ui.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2"
+  }
+}
